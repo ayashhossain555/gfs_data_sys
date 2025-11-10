@@ -1,0 +1,17 @@
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Place the folde named 'python-gfs-download' in your home folder.
+
+Open terminal in the folder 'python-gfs-download'
+
+First do chmod 777 *
+
+Run
+
+./gfs_downloader_v2.sh
+
+Or
+
+python gfs_downloader_v1.py
+
+The script will folders for storing data.
+Do not delete or move any file or folder
