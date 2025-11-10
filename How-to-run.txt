@@ -1,17 +1,31 @@
 +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
-Place the folde named 'python-gfs-download' in your home folder.
+QUICK START GUIDE - GFS Data Download System
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
-Open terminal in the folder 'python-gfs-download'
+For detailed installation and usage instructions, see: LINUX_SERVER_INSTALLATION.md
 
-First do chmod 777 *
+QUICK SETUP:
+------------
+1. Clone the repository
+2. Run setup script:
+   chmod +x setup.sh
+   ./setup.sh
 
-Run
+3. Activate virtual environment:
+   source venv/bin/activate
 
-./gfs_downloader_v2.sh
+4. Run the downloader:
+   python3 main.py
+   OR
+   python3 gfs_downloader_v1.py
+   OR
+   ./gfs_downloader_v2.sh
 
-Or
+For hourly time series conversion:
+   ./One-hrly-gfs-TS.sh
 
-python gfs_downloader_v1.py
+NOTE: Always activate the virtual environment before running scripts!
+     source venv/bin/activate
 
-The script will folders for storing data.
-Do not delete or move any file or folder
+The scripts will create folders for storing data automatically.
+Do not delete or move any file or folder created by the scripts.
